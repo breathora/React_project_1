@@ -9,9 +9,6 @@ const FirstComponent = () => {
             <p>Всем привет! Это мой компонент!</p>
             <img src={logo} className="App-logo" alt="logo" />
             <ChildrenComponent name="Ксения" text="Привет мир!"></ChildrenComponent>
-            <ChildrenComponent name="Олег" text="Привет мир!"></ChildrenComponent>
-            <ChildrenComponent name="Василий" text="Привет мир!"></ChildrenComponent>
-            <ChildrenComponent name="Илья" text="Привет мир!"></ChildrenComponent>
         </div>
     )
 }
